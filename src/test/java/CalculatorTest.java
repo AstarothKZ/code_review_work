@@ -28,7 +28,11 @@ class CalculatorTest {
     }
 
     @Test
-    void solver() {
-        assertEquals(7, calculator.solver());
+    void solver_kos() {
+        assertEquals(53, calculator.solver_kos());
+      
+    @Test
+    void solver_kor() {
+        assertEquals(4, calculator.solver_kor());
     }
 }
