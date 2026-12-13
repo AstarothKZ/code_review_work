@@ -30,6 +30,7 @@ class CalculatorTest {
     @Test
     void solver_kos() {
         assertEquals(53, calculator.solver_kos());
+    }
       
     @Test
     void solver_kor() {

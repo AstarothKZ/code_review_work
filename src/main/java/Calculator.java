@@ -13,6 +13,7 @@ public class Calculator {
     }
     public int solver_kos(){
         return add(times(25, 2), 3);
+    }
 
     public int solver_kor() {
         return div(dif(11, 3), 2);
